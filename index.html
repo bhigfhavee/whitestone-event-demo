@@ -1,6 +1,7 @@
 <!DOCTYPE html><html lang="en">
 <head>
     <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Explore Whitestone Event Place in Oregun, Ikeja, Lagos. Discover elegant event spaces for weddings, corporate events and special celebrations.">
 <meta property="og:title" content="Whitestone Event Place | Premium Events">
 
@@ -9,7 +10,7 @@
 
 <meta property="og:type" content="website">
 
-<meta property="og:image" content="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=1200&q=65
+<meta property="og:image" content="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=1200&q=65">
 
 <title>Whitestone Event Place | Premium Event Venue in Ikeja, Lagos</title>
 
@@ -139,30 +140,51 @@
 
         <p>Tell us about your upcoming event and let's start planning.</p>
         <form id="bookingForm" class="booking-form">
+            <div class="booking-field">
+                <label for="fullName">Full name</label>
+                <input type="text" id="fullName" autocomplete="name" maxlength="100" required>
+            </div>
 
-    <input type="text" id="fullName"
-        placeholder="Your full name" required>
+            <div class="booking-field">
+                <label for="phone">Phone number</label>
+                <input type="tel" id="phone" autocomplete="tel" maxlength="40" required>
+            </div>
 
-    <input type="tel" id="phone"
-        placeholder="Your phone number" required>
+            <div class="booking-field">
+                <label for="eventType">Event type</label>
+                <select id="eventType" required>
+                    <option value="">Select event type</option>
+                    <option>Wedding</option>
+                    <option>Birthday</option>
+                    <option>Corporate Event</option>
+                    <option>Conference</option>
+                    <option>Other</option>
+                </select>
+            </div>
 
-    <select id="eventType" required>
-        <option value="">Select event type</option>
-        <option>Wedding</option>
-        <option>Birthday</option>
-        <option>Corporate Event</option>
-        <option>Conference</option>
-        <option>Other</option>
-    </select>
+            <div class="booking-field">
+                <label for="eventDate">Event date</label>
+                <input type="date" id="eventDate" required>
+            </div>
 
-    <input type="date" id="eventDate" required>
+            <div class="booking-field booking-wide">
+                <label for="message">Anything else? (optional)</label>
+                <textarea id="message" maxlength="500" placeholder="Guest count, preferred hall or setup"></textarea>
+            </div>
 
-    <textarea id="message"
-        placeholder="Tell us more about your event"></textarea>
+            <button type="submit" class="booking-wide" id="reviewEnquiry" disabled>Review enquiry</button>
+            <noscript>Enable JavaScript to review your enquiry, or use the contact link below.</noscript>
+        </form>
 
-    <button type="submit">Send Booking Enquiry</button>
-
-</form
+        <section id="enquiryReview" class="enquiry-review" aria-labelledby="reviewHeading" hidden>
+            <h3 id="reviewHeading" tabindex="-1">Review your enquiry</h3>
+            <p>Nothing has been sent. This is an enquiry, not a booking.</p>
+            <pre id="enquiryDraft"></pre>
+            <div class="enquiry-actions">
+                <button type="button" id="editEnquiry">Edit details</button>
+                <a id="openWhatsApp" target="_blank" rel="noopener noreferrer">Continue to WhatsApp</a>
+            </div>
+        </section>
 
     </section>
 
@@ -177,7 +199,7 @@
 
    <p>
     WhatsApp:
-    <a href="https://wa.me/2348093600009" target="_blank">
+    <a href="https://wa.me/2348093600009" target="_blank" rel="noopener noreferrer">
         +234 809 360 0009
     </a>
 </p>
@@ -185,12 +207,12 @@
 <p>
     Instagram:
     <a href="https://www.instagram.com/whitestoneplace/"
-       target="_blank">
+       target="_blank" rel="noopener noreferrer">
         @whitestoneplace
     </a>
-    <p>
-    <a href="#booking">Make a Booking Enquiry</a>
 </p>
+<p>
+    <a href="#booking">Make a Booking Enquiry</a>
 </p>
     <p class="copyright">
         © 2026 Whitestone Event Place Demo. Portfolio concept.
